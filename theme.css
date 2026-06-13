@@ -212,17 +212,17 @@ fieldset {
 
 .skinHeader.semiTransparent { background-color: transparent; }
 
-/* Dramatic gradient fade from top — like Apple TV app on tvOS */
+/* Subtle gradient fade from top — sits behind header children */
 .skinHeader-withBackground::before {
     content: '';
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
-    height: 10em;
+    height: 7em;
     pointer-events: none;
-    background: linear-gradient(to bottom, rgba(10,10,12,0.95) 0%, transparent 100%);
-    z-index: 1;
+    background: linear-gradient(to bottom, rgba(10,10,12,0.55) 0%, transparent 100%);
+    z-index: 0;
 }
 
 .headerLeft,
